@@ -1080,6 +1080,11 @@ date: 30 Nov 2026
 ---
 
 I *ask* myself from time to time, if I am acting like the kind of person I want *to become* or not. 
+`,"../content/thoughts/2026-11-30-001.md":`---
+date: 30 Nov 2026
+---
+
+I still find it quite a bit hard, getting used to big money games. Atleast what seems to be *big money* to me, right now. Just seeing some big numbers go *up and down*, is not that easy ehhh... 
 `}),Br={},Vr={...zr,...Br};function Hr(e){let t=e.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);if(!t)return{data:{},content:e.trim()};let n={};return t[1].split(`
 `).forEach(e=>{let t=e.indexOf(`:`);t<0||(n[e.slice(0,t).trim()]=e.slice(t+1).trim())}),{data:n,content:t[2].trim()}}var Ur=e=>String(e).trim().toLowerCase()===`true`,L=Object.entries(Vr).map(([e,t])=>{let{data:n,content:r}=Hr(t),i=e.split(`/`).pop().replace(`.md`,``),a=n.date||``;return{slug:i,date:mr(a),rawDate:a,body:r,draft:Ur(n.draft)}}).filter(e=>!e.draft).sort((e,t)=>{let n=fr(t.rawDate)-fr(e.rawDate);return n===0?t.slug.localeCompare(e.slug):n}),Wr=Object.assign({"../content/posts/art-appreciation-preview.md":`---
 title: Appreciation for Art

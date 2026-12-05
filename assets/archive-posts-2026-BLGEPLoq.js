@@ -39,7 +39,9 @@ What still always perplexed me was:
 
 - I think it goes without saying...
 
-- Enjoy the good rays while you tan.`,"my-shayaris":`<br/>
+- Enjoy the good rays while you tan.
+
+- Eh! lawn dime know si!`,"my-shayaris":`<br/>
 
 1. 
 

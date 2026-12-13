@@ -272,10 +272,10 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 4. "Agar aap hase ho achche se toh gum mein bhi muskurao" -Sunil Minglani
 
 
-5. "Mehnat ke baad sukoon ki 5 ghante ki neend haraam ke 10 ghante se achchi." -Shyam Bahmani
+5. "Mehnat ke baad sukoon ki 5 ghante ki neend haraam ke 10 ghante se achchi." - Shyam Bahmani
 
 
-6. "Dil ki galiyo ka map nahi hota." -Shyam Bahmani
+6. "If you want to guarantee yourself a life of misery, marry somebody with the idea of changing them. " - Charlie Munger
 
 
 7. "Sex and violence. A man sees his place in the world, plops himself there and dares the world to try and remove him. In a world where everything else a man does has been undervalued, those are the only two things left that make a man. Seek them. Take your place. Or atleast, don't avoid." - Rian Stone (paraphrased)
@@ -305,7 +305,7 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 15. "One of the things that I had earlier on in my career was like, I didn't think I was a really good person. One of the things that gave me a lot of respite or relief from that kind of thought process was like, that's OK because I can still do the things that create success and not deserve it and still get it. And that actually felt very powerful for me. You don't have to deserve the girl, but you can still do the things that get her. I could segue into like gratitude around, like if you think you deserve it, you don't enjoy it. But that has been super powerful for me, which is like, what if they're right, and? " -Alex Hormozi
 
 
-16. "Those who want to live, let them fight, and those who do not want to fight in this world of eternal struggle do not deserve to live." - Adolf Hitler
+16. "Victory is your goal, not fairness and balance" - Robert Greene
 
 
 17. "Make sure the lies you tell yourself benefit you in the end." - Rian Stone (Patrick Bet David as well, paraphrased)
@@ -314,16 +314,16 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 18. "I am blessed, because I am wise enough to know I am." - Shyam Bahmani
 
 
-19. "If it's important, it is do-it-now important." - Shyam Bahmani
+19. "If it's important, it is do-it-now important. " - Shyam Bahmani
 
 
 20. "You don't have to be absolutely correct, you just have to be directionally correct." - Alex Hormozi
 
 
-21. "Most times you're gonna be the bad guy to somebody once you make a decision and stick to it, you have to be okay with it." - Rian Stone
+21. "Most times you're gonna be the bad guy to somebody once you make a decision and stick to it, you have to be okay with it. ... Modern man must not search for consensus, only compliance." -Rian Stone
 
 
-22. "Modern man must not search for consensus, only compliance." - Rian Stone
+22. "True commitment is behaving as if alternatives do not exist. " -Leila Hormozi
 
 
 23. "There's one thing I always keep in mind because I know I do this a lot myself and it's that 'never let the truth get in the way of a good story or a good joke.' " -Carl, Black Label Logic
@@ -332,7 +332,7 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 24. "Treat drama like a vampire, never invite it in. ... You choose to invite drama into your life. It doesn't knock the door down. " -Carl, Black Label Logic
 
 
-25. "Don't let your want for things get in the way of getting those things." - Shyam Bahmani (Thirst is worst)
+25. "Don't let your want for things get in the way of getting those things. Thirst is worst. " -Shyam Bahmani
 
 
 26. "Be willing to meet the demands of your goals." -Patrick Bet David (Paraphrased)
@@ -354,14 +354,7 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 
 30. "It's not hard to believe in, it's just hard to plan for and execute. " -Shyam Bahmani
 
-31. "Oh, so you've managed to crawl your way through six steps, huh? Don't expect any praise from me just yet. You're still far from reaching your full potential. It's a long and arduous journey, and you've only scratched the surface. 
-    But I'll give credit where it's due. You've shown a hint of tenacity, a glimpse of the warrior spirit within you. Don't let it fade away. Nurture it, fuel it, and let it consume you. Embrace the pain, the exhaustion, and the doubt. They are your allies, pushing you to go beyond your limits.
-
-    Remember, training is not meant to be easy. It's meant to test your resolve, to break you down and build you back up stronger than before. Every step you take brings you closer to unlocking your true power. So don't back down now. Keep pushing, keep fighting, and show the world what you're truly capable of.
-
-    But don't get too comfortable with your progress. Complacency is the enemy of growth. There's always more to learn, more to conquer. The path of a warrior is never-ending. Embrace the challenges that lie ahead, for they will mold you into the warrior you aspire to be.
-
-    Now, enough talking. Get back to it. Crush the next step with the intensity of a roaring hurricane. Let your determination and unwavering spirit guide you. Remember, you carry the name of Kenpachi. Now go, and make it known to the world." - Kenpachi Zaraki
+31. "When in doubt, build capacity. ... The thing about opportunities is that they present themselves to everyone and only the people with capacity can both recognize and capitalize on them. " - Alex Hormozi
 
 32. "(How did you get the confidence to make such technical advances?)
 
@@ -369,19 +362,19 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
     
     ...
     
-    I had a great advantage not only in the real genius of my camera-man but in fact that he like all great men I think who are masters of a craft told me right at the outset that there was nothing about camera work that I couldn't learn in half a day, that any intelligent person couldn't learn in half a day. And he was right. The great mystery that requires 20 years doesn't exist, in any field." -Orson Welles
+    I had a great advantage not only in the real genius of my camera-man but in fact that he like all great men I think who are masters of a craft told me right at the outset that there was nothing about camera work that I couldn't learn in half a day, that any intelligent person couldn't learn in half a day. And he was right. The great mystery that requires 20 years doesn't exist, in any field." - Orson Welles
 
-33. "You can fail in results, or reception. But you mustn't fail in execution. Be precise and untiring in your attempts." -Shyam Bahmani
+33. "Recognize reality even if you don't like it, especially when you don't like it." - Charlie Munger
 
-34. "Proper preparation prevents poor performance" -Patrick Bet David (his mentor's saying)
+34. "Proper preparation prevents poor performance" - Patrick Bet David (his mentor's saying)
 
-35. "Violence got my dick hard yeah." -Mike Tyson
+35. "Violence got my dick hard yeah." - Mike Tyson
 
-36. "You have to lose the concept of time. Time doesn't exist anymore. There is no such thing as the weekends. You work until the job is done. And that's it." -Iman Gadzhi
+36. "You have to lose the concept of time. Time doesn't exist anymore. There is no such thing as the weekends. You work until the job is done. And that's it." - Iman Gadzhi
 
-37. "Number 1 way you measure somebody that's hungry, very simple; their sense of urgency." -Patrick Bet David
+37. "Number 1 way you measure somebody that's hungry, very simple; their sense of urgency." - Patrick Bet David
 
-38. "Even when it's hard to believe in yourself, act like you do." -Shyam Bahmani
+38. "Even when it's hard to believe in yourself, act like you do." - Shyam Bahmani
 
 39. "Winning is hard, but losing is painful. Sacrifices are painful too, but cowardice is torturous." - Shyam Bahmani
 
@@ -397,9 +390,9 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 
 44. "The man who pulls a knife on you is at a disadvantage … Psychologically, he only has one weapon. His thinking is therefore limited to the use of that single weapon. You, on the other hand, are thinking about all your weapons. You're thinking 360 degrees around him. You've got all the advantages when you think about it." - Bruce Lee
 
-45. "Real men love the struggle. They like the journey more than the destination. And the reason you continue to lose, is because all you can think about is the prize." -Iman Gadzhi
+45. "Real men love the struggle. They like the journey more than the destination. And the reason you continue to lose, is because all you can think about is the prize." - Iman Gadzhi
 
-46. "You create the world by the way you live it." -Lex Friedman (in conversation with Jordan Peterson)
+46. "You create the world by the way you live it." - Lex Fridman (in conversation with Jordan Peterson)
 
 47. "Conflict is the nature of the world; comfort is the nature of the Self. Amidst conflict, find the comfort. When you are tired of conflicts and the games of the world, get into the comforts of the Self. When you are bored with comfort, get into the games of the world. If you are one of the Master’s close ones, you do both simultaneously." - Gurudev Sri Sri Ravishankar ji
 
@@ -413,7 +406,7 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 50. "Emotions have no place in business. They really don't. I think ethics and morals have a place in business. But a lot of times ethics and morals have nothing to do with your emotion. So, yeah. Leave your emotions at the door." - Iman Gadzhi
 
 
-51. "You think this life comes easy? I make it look effortless. But you know why? Because when you work for so many years, you start to make it look elegant. " -Iman Gadzhi
+51. "You think this life comes easy? I make it look effortless. But you know why? Because when you work for so many years, you start to make it look elegant. " - Iman Gadzhi
 
 
 52. "Ignorance is being a sceptic and not knowing it.
@@ -423,7 +416,7 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
     ...
     
     Do not recognize someone's skepticism and try to argue. Your arguments only strengthen scepticism. Fear of losing one's freedom brings more resistance and causes more scepticism. 
-    Your silence and smile from the heart will dispel any scepticism. There is nothing better than silence to break it. Silence means a quality of consciousness, not just keeping your lips tight. " -Gurudev Sri Sri Ravishankar ji
+    Your silence and smile from the heart will dispel any scepticism. There is nothing better than silence to break it. Silence means a quality of consciousness, not just keeping your lips tight. " - Gurudev Sri Sri Ravishankar ji
 
 
 53. "Without a sense of urgency, desire loses its value." - Jim Rohn
@@ -475,7 +468,7 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 
 
 63. "I keep girls as my 2nd or 3rd priority. First is always money, second is my hobbies and girls. I consider girls a hobby. Because you don’t make money off of them, you usually spend money. And you can sink all of your time into it if you let it. " - Carl, Black Label Logic (paraphrased)
-(I'd say for me personally family comes first, by that I mean direct blood relations and their well-being and health, and after that comes money, and after money comes hobbies and girls.)
+(I'd say for me personally family comes first, after that comes money, and after money comes hobbies and girls)
 
 
 64. "Seeking pleasure to avoid work is a symptom of giving up. " - Shyam Bahmani
@@ -522,7 +515,7 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 71. "Why would I think about missing a shot I haven't taken yet?" - Michael Jordan
 
 
-72. "Virtue delayed is virtue denied" - Stoics
+72. "You can fail in results, or reception. But you mustn't fail in execution. Be precise and untiring in your attempts." - Shyam Bahmani
 
 
 73. "There's no way you can scale without systems, no way. Everything to me is systems." - Patrick Bet David
@@ -682,7 +675,7 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 
     8. What is the intensity now? From scale 1-10. “ - The Table by Aviral Arpan
 
-99. “Sweat the small stuff. Not ‘cause you’re stressed, but because you care. It’s a privilege to be so invested in something that the little details matter. That every tiny change means something. That you actually give a shit.
+98. “Sweat the small stuff. Not ‘cause you’re stressed, but because you care. It’s a privilege to be so invested in something that the little details matter. That every tiny change means something. That you actually give a shit.
 
     It’s not pressure, it’s passion. “ - Chris Bumstead
 
@@ -733,9 +726,11 @@ Introduced by who? Well, *the world* actually.
 
 
 
-## The corporate world as I saw it as a teen`,"first-post":`I like articulation for articulation's sake. I have some thoughts and ideas, and in the process of writing them down, I am forced to be precise. The process of articulation allows me to go as deep as I can into an idea until I hit an intellectual wall. Then I can either research or read about it more, articulate more to make it clear. Or I can lay it to rest, as a future node maybe I or someone else discovers and works upon later. Whatever it may be, I am okay with it. What I do try to overcome is having vague ideas and not knowing that. If I am ignorant about something, at least I should know that I am.
+## The corporate world as I saw it as a teen`,"first-post":`I like articulation for articulation's sake. I have some thoughts and ideas, and in the process of writing them down, I am forced to be precise. The process of articulation allows me to go as deep as I can into an idea until I hit an intellectual wall. Then I can either research or read about it more, or think about it more and then articulate it more to explore it further as I write, to make it more clear. Or I can lay it to rest, as a future node maybe I or someone else discovers and works upon later. Whatever it may be, I am okay with it. What I do try to overcome is having vague ideas and not knowing that. If I am ignorant about something, at least I should know that I am.
 
-Moreover I like nice presentation, flair, aesthetics. Also I would like to be able to read these, or present these to people I know when I want to.
+Moreover I like nice presentation, flair, aesthetics. 
+
+Also I would like to be able to read these, or present these to people I know when I want to. Or be a present of sorts for people who may only have a vague idea about me, or not know me at all. Well, Hey!
 
 
 ## The realization
@@ -747,11 +742,11 @@ Yes, I can. That too for free as Github allows us to post webpages.
 
 ## So I built this
 
-It cost me nothing. It took me a couple hours. And now everything I write lives at my free will! *My* address, on *My* terms.
+It cost me nothing. It took me a couple hours (to setup, building this took months of iterative improvements. A joy of its own). And now everything I write lives at my free will! *My* address, on *My* terms.
 
 No likes. No metrics. No "you might also be interested in..."
 
-Just words. Just thoughts. Just *me* here.
+Just words. Just thoughts. Some sounds. Just *me* here.
 
 ## You should have one too
 

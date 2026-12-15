@@ -263,25 +263,25 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
     case scenario and get yourself mentally to a place where you're almost walking into that. " - Jon Jones (paraphrased)
 
 
-3. "L'état, C'est moi." / "I am the state." -King Louis XIV
+3. "L'état, C'est moi." / "I am the state." - King Louis XIV
     
     His taciturnity was self-imposed, an act, a mask he used to keep everyone below him off-balance.
     No one could try to deceive him by saying what they thought he wanted to hear,because no one knew what he wanted to hear. 
 
 
-4. "Agar aap hase ho achche se toh gum mein bhi muskurao" -Sunil Minglani
+4. "Agar aap hase ho achche se toh gum mein bhi muskurao." - Sunil Minglani
 
 
 5. "Mehnat ke baad sukoon ki 5 ghante ki neend haraam ke 10 ghante se achchi." - Shyam Bahmani
 
 
-6. "If you want to guarantee yourself a life of misery, marry somebody with the idea of changing them. " - Charlie Munger
+6. "If you want to guarantee yourself a life of misery, marry somebody with the idea of changing them." - Charlie Munger
 
 
 7. "Sex and violence. A man sees his place in the world, plops himself there and dares the world to try and remove him. In a world where everything else a man does has been undervalued, those are the only two things left that make a man. Seek them. Take your place. Or atleast, don't avoid." - Rian Stone (paraphrased)
 
 
-8. "Most guys when you ask them about their situations they always describe it from the perspective and the lens of their wife. 'She's such a bitch this...she did this...she did this...'. (After hearing this) You know nothing about the guy at all and his life but you know everything about his wife and you're like 'Hey put her on the line because if you keep talking about her like this I might have to fuck her'. "- Rian Stone
+8. "Most guys when you ask them about their situations they always describe it from the perspective and the lens of their wife. 'She's such a bitch this...she did this...she did this...'. (After hearing this) You know nothing about the guy at all and his life but you know everything about his wife and you're like 'Hey put her on the line because if you keep talking about her like this I might have to fuck her'. " - Rian Stone
 
 
 9. "Remembering that I’ll be dead soon is the most important tool I’ve ever encountered to help me make the big choices in life. Because almost everything — all the external expectations, all pride, all fear of embarrassment or failure — these things just fall away in the face of death, leaving only what is truly important. Remembering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked." - Steve Jobs.
@@ -302,7 +302,7 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 14. "No one is far away...only space" - Naveen, Y21 IITK
 
 
-15. "One of the things that I had earlier on in my career was like, I didn't think I was a really good person. One of the things that gave me a lot of respite or relief from that kind of thought process was like, that's OK because I can still do the things that create success and not deserve it and still get it. And that actually felt very powerful for me. You don't have to deserve the girl, but you can still do the things that get her. I could segue into like gratitude around, like if you think you deserve it, you don't enjoy it. But that has been super powerful for me, which is like, what if they're right, and? " -Alex Hormozi
+15. "One of the things that I had earlier on in my career was like, I didn't think I was a really good person. One of the things that gave me a lot of respite or relief from that kind of thought process was like, that's OK because I can still do the things that create success and not deserve it and still get it. And that actually felt very powerful for me. You don't have to deserve the girl, but you can still do the things that get her. I could segue into like gratitude around, like if you think you deserve it, you don't enjoy it. But that has been super powerful for me, which is like, what if they're right, and? " - Alex Hormozi
 
 
 16. "Victory is your goal, not fairness and balance" - Robert Greene
@@ -320,25 +320,25 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 20. "You don't have to be absolutely correct, you just have to be directionally correct." - Alex Hormozi
 
 
-21. "Most times you're gonna be the bad guy to somebody once you make a decision and stick to it, you have to be okay with it. ... Modern man must not search for consensus, only compliance." -Rian Stone
+21. "Most times you're gonna be the bad guy to somebody once you make a decision and stick to it, you have to be okay with it. ... Modern man must not search for consensus, only compliance." - Rian Stone
 
 
-22. "True commitment is behaving as if alternatives do not exist. " -Leila Hormozi
+22. "True commitment is behaving as if alternatives do not exist. " - Leila Hormozi
 
 
-23. "There's one thing I always keep in mind because I know I do this a lot myself and it's that 'never let the truth get in the way of a good story or a good joke.' " -Carl, Black Label Logic
+23. "There's one thing I always keep in mind because I know I do this a lot myself and it's that 'never let the truth get in the way of a good story or a good joke.' " - Carl, Black Label Logic
 
 
-24. "Treat drama like a vampire, never invite it in. ... You choose to invite drama into your life. It doesn't knock the door down. " -Carl, Black Label Logic
+24. "Treat drama like a vampire, never invite it in. ... You choose to invite drama into your life. It doesn't knock the door down. " - Carl, Black Label Logic
 
 
-25. "Don't let your want for things get in the way of getting those things. Thirst is worst. " -Shyam Bahmani
+25. "Don't let your want for things get in the way of getting those things. Thirst is worst. " - Shyam Bahmani
 
 
-26. "Be willing to meet the demands of your goals." -Patrick Bet David (Paraphrased)
+26. "Be willing to meet the demands of your goals." - Patrick Bet David (Paraphrased)
 
 
-27. "It's all risky. I'll tell you how risky life is, you're not gonna get out alive. " -Jim Rohn
+27. "It's all risky. I'll tell you how risky life is, you're not gonna get out alive. " - Jim Rohn
 
 
 28. "The heaviest things in life aren't iron or gold but unmade decisions.
@@ -350,9 +350,9 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
     ... I had all this fear around decisions which was really just hard conversations that I was postponing that I needed to have, and I think when I was confronted with my own death, I was able to 'nut up' and actually have those conversations because I was like 'Oh if I don't then I am gonna stress myself out enough that I don't want to be here' " - Alex Hormozi (paraphrased)
 
 
-29. "You wake up earlier, you get more shit done, and when you get more shit done you get a greater sense of productivity and when you get a greater sense of productivity you build more confidence and when you build more confidence you take more risks and when you take more risks you are willing to do more things and when you do more things you are able to achieve more outcomes" -Bedros Keuilian (paraphrased)
+29. "You wake up earlier, you get more shit done, and when you get more shit done you get a greater sense of productivity and when you get a greater sense of productivity you build more confidence and when you build more confidence you take more risks and when you take more risks you are willing to do more things and when you do more things you are able to achieve more outcomes" - Bedros Keuilian (paraphrased)
 
-30. "It's not hard to believe in, it's just hard to plan for and execute. " -Shyam Bahmani
+30. "It's not hard to believe in, it's just hard to plan for and execute. " - Shyam Bahmani
 
 31. "When in doubt, build capacity. ... The thing about opportunities is that they present themselves to everyone and only the people with capacity can both recognize and capitalize on them. " - Alex Hormozi
 
@@ -573,7 +573,7 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 81. "Martial arts is like hot water, if you don't keep heating the water, it gonna be cold. " - Lyoto Machida
 
 
-82. " I get happier the harder it is because I know no one else will follow. " Alex Hormozi
+82. " I get happier the harder it is because I know no one else will follow. " - Alex Hormozi
 
 
 83. "Make money, help people, have fun. " - David Meltzer
@@ -673,7 +673,7 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 
     7. What is a more balanced/near-reality perspective?
 
-    8. What is the intensity now? From scale 1-10. “ - The Table by Aviral Arpan
+    8. What is the intensity now? From scale 1-10. “ - The Table of Aviral Arpan
 
 98. “Sweat the small stuff. Not ‘cause you’re stressed, but because you care. It’s a privilege to be so invested in something that the little details matter. That every tiny change means something. That you actually give a shit.
 
@@ -681,7 +681,9 @@ Never compromise. If you're feeling uneasy with their behavior or statements, ju
 
 99. “You’re either humble, or you’re about to be. “ - David Meltzer (Relayed)
 
-100. “The opponent is an idiot until proven otherwise. “ - Magnus Carlsen`,"on-marketing":`<br/>
+100. "People only root for people who don't need it. ... When I was on my lonely path, that's when you want people to root for you, that's when you want people to support you. Once you've already won people are like ' He's amazing, he's so good', that's the time when you need it the least. So you always have to be the person who root for you before everyone else does. And it's usually a single slow clap, in the auditorium, for a very long time. That's just you, rooting for you. People usually struggle to do things alone, and the path of the exceptional person is one of an exception.  " - Alex Hormozi
+
+101. “The opponent is an idiot until proven otherwise. “ - Magnus Carlsen`,"on-marketing":`<br/>
 
 # What's been up?
 

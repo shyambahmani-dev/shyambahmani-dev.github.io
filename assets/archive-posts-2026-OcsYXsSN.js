@@ -143,6 +143,33 @@ Hum sookh gaye,<br/>
 Hum pyaar ki pyaas ko bhul gaye."
 
 <br/>
+<br/>
+
+
+10. 
+
+>"Kayi baar soch mein padta hu,<br/>
+Main hakikat mein jeeta hu kya ab ya,<br/><br/>
+Sapne dekhne se darta hu?"
+
+<br/>
+<br/>
+
+
+11. 
+
+>"Jinke sparsh ko inn dino tune itna kosa tha,<br/><br/>
+Kabhi inhi haathon par tujhe bahot bharosa tha."
+
+<br/>
+<br/>
+
+12. 
+
+>"Apni galtiyo ko seekh samajh thoda dil khol leta hu.<br/><br/>
+Aur joh aadatein nahi chutti unhe shaunk bol deta hu."
+
+<br/>
 <br/>`,"the-slow-poison-called-compromise":`I wrote this after having been struck a little in life. I got cheated on a long while ago. I didn’t get what I wanted; I was feeling dejected (or felt rejected, to be honest). The form that this feeling took, was dark and soul-deadening. But once the waves of emotional turmoil toned down a bit, my mind was forced to think:
 
 ### “What in good God’s name (Shri Vishnu Bhagwaan ji) just happened? What part did I have in it? And how do I avoid this in future?”

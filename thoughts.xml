@@ -6,7 +6,16 @@
     <atom:link href="https://shyambahmani-dev.github.io/thoughts.xml" rel="self" type="application/rss+xml" />
     <description>Short, tweet-style posts by Shyam Bahmani.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:32:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:14:13 GMT</lastBuildDate>
+    <item>
+      <title>There is a certain pleasure of discovery in my profession that is…</title>
+      <link>https://shyambahmani-dev.github.io/#/thoughts/2026-12-19-000</link>
+      <guid isPermaLink="false">https://shyambahmani-dev.github.io/#/thoughts/2026-12-19-000</guid>
+      <pubDate>Fri, 18 Dec 2026 18:30:00 GMT</pubDate>
+      <description>There is a certain pleasure of discovery in my profession that is very satisfying to the soul.</description>
+      <content:encoded><![CDATA[<p>There is a certain pleasure of discovery in my profession that is very satisfying to the <em>soul.</em></p>
+]]></content:encoded>
+    </item>
     <item>
       <title>Work always brings me to peace. Getting progress in something, no…</title>
       <link>https://shyambahmani-dev.github.io/#/thoughts/2026-12-13-000</link>
@@ -1796,15 +1805,6 @@
       <pubDate>Fri, 03 Jul 2026 18:30:00 GMT</pubDate>
       <description>If banana as a word is funny, think Bananas. Bananas. Bananas. Banenas. Buhnaenaas.</description>
       <content:encoded><![CDATA[<p>If banana as a word is funny, think <em>Bananas</em>. Bananas. Bananas. Banenas. Buhnaenaas.</p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>I enjoy pull days. I enjoy push days. I enjoy leg days.</title>
-      <link>https://shyambahmani-dev.github.io/#/thoughts/2026-07-04-000</link>
-      <guid isPermaLink="false">https://shyambahmani-dev.github.io/#/thoughts/2026-07-04-000</guid>
-      <pubDate>Fri, 03 Jul 2026 18:30:00 GMT</pubDate>
-      <description>I enjoy pull days. I enjoy push days. I enjoy leg days.</description>
-      <content:encoded><![CDATA[<p>I enjoy pull days. I enjoy push days. I <em>enjoy</em> leg days.</p>
 ]]></content:encoded>
     </item>
   </channel>

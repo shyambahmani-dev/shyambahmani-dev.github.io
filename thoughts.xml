@@ -6,7 +6,16 @@
     <atom:link href="https://shyambahmani-dev.github.io/thoughts.xml" rel="self" type="application/rss+xml" />
     <description>Short, tweet-style posts by Shyam Bahmani.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:14:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:13:13 GMT</lastBuildDate>
+    <item>
+      <title>&apos;Kya naa insaafi, kya khudgarzi hai yeh iss duniya mein insaan pankha…</title>
+      <link>https://shyambahmani-dev.github.io/#/thoughts/2026-12-20-000</link>
+      <guid isPermaLink="false">https://shyambahmani-dev.github.io/#/thoughts/2026-12-20-000</guid>
+      <pubDate>Sat, 19 Dec 2026 18:30:00 GMT</pubDate>
+      <description>&apos;Kya naa insaafi, kya khudgarzi hai yeh iss duniya mein insaan pankha bhi sirf vahi chalata hai jahaan khud baitha ho! Main, Main, Main! Baaqi pankho ko independent chalne ka haq nahi hai kya? Koi strong independent pankha chalta dikh jaaye toh sabko chiddh machti hai!&apos;</description>
+      <content:encoded><![CDATA[<p>&#39;Kya naa insaafi, kya khudgarzi hai yeh iss duniya mein insaan pankha bhi sirf vahi chalata hai jahaan khud baitha ho! <em>Main, Main, Main!</em> Baaqi pankho ko <em>independent</em> chalne ka haq nahi hai kya? Koi <em>strong</em> independent pankha chalta dikh jaaye toh sabko chiddh machti hai!&#39;</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>There is a certain pleasure of discovery in my profession that is…</title>
       <link>https://shyambahmani-dev.github.io/#/thoughts/2026-12-19-000</link>
@@ -1796,15 +1805,6 @@
       <pubDate>Sun, 05 Jul 2026 18:30:00 GMT</pubDate>
       <description>Delays of effort hurt the soul.</description>
       <content:encoded><![CDATA[<p>Delays of effort <em>hurt the soul</em>.</p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>If banana as a word is funny, think Bananas. Bananas. Bananas.…</title>
-      <link>https://shyambahmani-dev.github.io/#/thoughts/2026-07-04-001</link>
-      <guid isPermaLink="false">https://shyambahmani-dev.github.io/#/thoughts/2026-07-04-001</guid>
-      <pubDate>Fri, 03 Jul 2026 18:30:00 GMT</pubDate>
-      <description>If banana as a word is funny, think Bananas. Bananas. Bananas. Banenas. Buhnaenaas.</description>
-      <content:encoded><![CDATA[<p>If banana as a word is funny, think <em>Bananas</em>. Bananas. Bananas. Banenas. Buhnaenaas.</p>
 ]]></content:encoded>
     </item>
   </channel>
